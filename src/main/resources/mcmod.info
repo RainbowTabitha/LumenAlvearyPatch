@@ -1,0 +1,20 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "A simple minecraft mod to fix some issues with the Lumen Alveary.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/RainbowTabitha/LumenAlvearyPatch",
+		"updateUrl": "",
+		"authorList": ["furtabs"],
+		"credits": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}

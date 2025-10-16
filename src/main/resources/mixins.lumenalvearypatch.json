@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.5-GTNH",
+  "package": "com.furtabs.lumenalvearypatch.mixin",
+  "refmap": "mixins.lumenalvearypatch.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinTileEntityLumenAlveary$MixinTemperatureMatchingEffect",
+    "MixinTileEntityLumenAlveary$MixinHumidityMatchingEffect"
+  ]
+}
